@@ -9,6 +9,8 @@
 
 - [ ] Add the tag "vx.y.z" (where x.y.z is ParaView's version)
 
+- [ ] Make the new branch the default branch
+
 # After the release
 
 - [ ] Test the package in a ubuntu virtual box
