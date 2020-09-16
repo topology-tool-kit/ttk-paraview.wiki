@@ -1,0 +1,19 @@
+# Before the release
+- [ ] Local compatibility test with ttk-dev
+
+- [ ] Update ttk-dev/paraview/patch for the new version
+
+- [ ] Dump the source in the repository (new branch)
+
+- [ ] Apply ttk-dev/paraview/patch and commit
+
+- [ ] Add the tag "vx.y.z" (where x.y.z is ParaView's version)
+
+# After the release
+
+- [ ] Test the package in a ubuntu virtual box
+
+- [ ] Modify the asset URL in ttk packaging
+
+- [ ] Update https://topology-tool-kit.github.io/installation.html
+
