@@ -13,6 +13,8 @@
 
 - [ ] Generate headless packages for the ttk's CI (add tag "v5.10.0-headless")
 
+- [ ] Update ttk's CI to use the latest headless packages (.github/workflows/: cacche.yml, check.yml, test.yml)
+
 # After the release
 
 - [ ] Test the package in a ubuntu virtual box
