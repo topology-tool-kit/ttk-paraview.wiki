@@ -11,6 +11,8 @@
 
 - [ ] Make the new branch the default branch
 
+- [ ] Generate headless packages for the ttk's CI (add tag "v5.10.0-headless")
+
 # After the release
 
 - [ ] Test the package in a ubuntu virtual box
