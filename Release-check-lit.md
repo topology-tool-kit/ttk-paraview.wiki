@@ -11,7 +11,7 @@
 
 - [ ] Make the new branch the default branch
 
-- [ ] Generate headless packages for the ttk's CI (add tag "v5.10.0-headless")
+- [ ] Generate headless packages for the ttk's CI (add tag "vx.y.z-headless")
 
 - [ ] Update ttk's CI to use the latest headless packages (.github/workflows/: cacche.yml, check.yml, test.yml)
 
